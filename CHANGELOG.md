@@ -1,3 +1,15 @@
+# 1.0.48 (Mon Dec 14 2026)
+
+#### 🐛 Bug Fix
+
+- feat: prepend the note title as a heading on export (#80) [#139](https://github.com/bingryan/obsidian-markdown-export-plugin/pull/139) ([@bingryan](https://github.com/bingryan))
+
+#### Authors: 1
+
+- [@bingryan](https://github.com/bingryan)
+
+---
+
 # 1.0.47 (Fri Nov 27 2026)
 
 #### 🐛 Bug Fix
